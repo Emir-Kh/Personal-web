@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Amir Hossein - Web Developer Portfolio">
+    <meta name="theme-color" content="#161519">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Contact Us | Fitness Website</title>
+    <meta name="description" content="Get in touch with our fitness team for personalized workout plans and inquiries">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="second-color"></div>
+    <header class="site-header">
+        <div class="logo">
+            <a href="Index.html">
+                <span class="logo-text">AH</span>
+            </a>
+        </div>
+        
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li class="nav-item">
+                    <a href="Index.html" class="nav-link">
+                        <span class="nav-icon">
+                            <img src="icon/icons8-home-48(1).png" alt="Home icon">
+                        </span>
+                        <span class="nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="aboutus.html" class="nav-link">
+                        <span class="nav-icon">
+                            <img src="icon/icons8-about-48.png" alt="About icon">
+                        </span>
+                        <span class="nav-text">About</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="workouts.html" class="nav-link">
+                        <span class="nav-icon">
+                            <img src="icon/icons8-briefcase-48.png" alt="Portfolio icon">
+                        </span>
+                        <span class="nav-text">Portfolio</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link active">
+                        <span class="nav-icon">
+                            <img src="icon/icons8-contacts-48.png" alt="Contact icon">
+                        </span>
+                        <span class="nav-text">Contact</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </header>
+    
+    <main>
+        <div class="page-header">
+            <h1 class="title-1">GET IN <span>TOUCH</span></h1>
+            <h2 class="title-2">CONTACT</h2>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Our Location</h3>
+                        <p>123 Fitness Street, Workout City</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h3>Phone Number</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h3>Email Address</h3>
+                        <p>contact@fitnesswebsite.com</p>
+                    </div>
+                </div>
+                <div class="social-media">
+                    <a href="#" title="Facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="Twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="form-container">
+                <form action="#" method="POST" id="contact-form">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="name" class="visually-hidden">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="YOUR NAME" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="email" class="visually-hidden">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="YOUR EMAIL" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="phone" class="visually-hidden">Your Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="YOUR NUMBER">
+                        </div>
+                        <div class="input-group">
+                            <label for="subject" class="visually-hidden">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="SUBJECT">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <label for="message" class="visually-hidden">Your Message</label>
+                        <textarea name="message" id="message" placeholder="YOUR MESSAGE" required></textarea>
+                    </div>
+                    <div class="form-submit">
+                        <button type="submit">SEND MESSAGE <i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Fitness Website. All rights reserved.</p>
+    </footer>
+    <script src="js/contact.js"></script>
+</body>
+</html>
